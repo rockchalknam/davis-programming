@@ -226,7 +226,8 @@ const LESSONS = [
     {n:"2.6 Warm Up 2", t:"Warm Up", p:50, s:"tiny", k:"standup"},
     {n:"How Many Seconds", t:"Student Code Debug", p:100, s:"short", k:"req"},
     {n:"2.6 Warm Up 3", t:"Warm Up", p:50, s:"tiny", k:"standup"},
-    {n:"RPS vs. Computer", t:"Student Code Debug", p:100, s:"short", k:"req"}
+    {n:"RPS vs. Computer", t:"Student Code Debug", p:100, s:"short", k:"req"},
+    {n:"Coding Practice 2", t:"Student Code Writing", p:100, s:"short", k:"bonus"}
   ]},
   {id:"3.1", unit:3, unitTitle:"Drawing", title:"Lines", acts:[
     {n:"3.1 Warm Up 1", t:"Warm Up", p:50, s:"tiny", k:"standup"},
